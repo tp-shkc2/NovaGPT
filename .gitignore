@@ -1,0 +1,9 @@
+nova-gpt/
+__pycache__/
+*.pyc
+checkpoints/
+models/
+llama.cpp/
+tokenizer/
+.venv/
+.env
