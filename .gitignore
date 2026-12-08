@@ -1,9 +1,10 @@
-nova-gpt/
 __pycache__/
-*.pyc
-checkpoints/
-models/
-llama.cpp/
-tokenizer/
+*.py[cod]
 .venv/
 .env
+checkpoints/
+models/
+tokenizer/*.model
+tokenizer/*.vocab
+llama.cpp/
+*.gguf

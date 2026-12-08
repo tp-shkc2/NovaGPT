@@ -1,5 +1,6 @@
 torch>=2.2
-transformers>=4.45
+transformers>=4.45,<5
 sentencepiece>=0.2
+tokenizers>=0.20
 numpy>=1.26
 safetensors>=0.4
